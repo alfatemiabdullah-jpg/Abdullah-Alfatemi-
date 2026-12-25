@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alfatemiabdullah-jpg.github.io/Abdullah-Alfatemi-/sitemap.xml
